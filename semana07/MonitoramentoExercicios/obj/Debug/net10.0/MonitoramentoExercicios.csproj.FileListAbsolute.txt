@@ -1,0 +1,10 @@
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/bin/Debug/net10.0/MonitoramentoExercicios
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/bin/Debug/net10.0/MonitoramentoExercicios.dll
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/bin/Debug/net10.0/MonitoramentoExercicios.pdb
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.AssemblyInfoInputs.cache
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.AssemblyInfo.cs
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.csproj.CoreCompileInputs.cache
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.dll
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/refint/MonitoramentoExercicios.dll
+/Users/marcodev/Desktop/S07 Tarefa Programa de Monitoramento de Exercícios/semana07/MonitoramentoExercicios/obj/Debug/net10.0/MonitoramentoExercicios.pdb
